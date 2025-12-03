@@ -1,0 +1,401 @@
+﻿Número,Fecha (dd/mm/aa),Nombre actividad,Costo,Presupuesto,Tiempo invertido,Tipo,Momento,No. de personas
+1,10/08/25,Gasolina,500,500,20,Transporte,Mañana,1
+2,11/08/25,Supermercado,620,700,60,Alimentos,Tarde,2
+3,12/08/25,Café con amiga,95,150,40,Entretenimiento,Tarde,2
+4,13/08/25,Medicina farmacia,180,250,15,Salud,Mañana,1
+5,14/08/25,Spotify,139,139,5,Entretenimiento,Noche,1
+6,15/08/25,Clase de padel,200,300,90,Ejercicio Deporte,Mañana,2
+7,16/08/25,Ropa blusa,449,600,50,Entretenimiento,Tarde,1
+8,17/08/25,Gasolina,400,400,15,Transporte,Mañana,1
+9,18/08/25,Cena con amigas,420,500,120,Entretenimiento,Noche,3
+10,19/08/25,Pedido Amazon,300,400,10,Entretenimiento,Noche,1
+11,20/08/25,Uber eats,250,300,70,Alimentos,Tarde,1
+12,21/08/25,Cine,180,250,150,Entretenimiento,Noche,2
+13,22/08/25,Transporte Uber,90,120,20,Transporte,Noche,1
+14,23/08/25,Medicina vitaminas,140,200,10,Alimentos Salud,Mañana,1
+15,24/08/25,Café con amiga,85,120,35,Entretenimiento,Tarde,2
+16,25/08/25,Gasolina,300,300,15,Transporte,Mañana,1
+17,26/08/25,Clase de padel,200,250,90,Ejercicio Deporte,Mañana,2
+18,27/08/25,Supermercado,610,700,65,Alimentos,Tarde,2
+19,28/08/25,Salida restaurante,350,500,100,Entretenimiento,Noche,2
+20,29/08/25,Ropa jeans,750,800,45,Entretenimiento,Tarde,1
+21,30/08/25,Suscripción Amazon,99,99,5,Entretenimiento,Noche,1
+22,31/08/25,Gasolina,360,450,20,Transporte,Mañana,1
+23,01/09/25,Medicina,200,300,15,Salud,Mañana,1
+24,02/09/25,Café con amiga,100,150,40,Entretenimiento,Tarde,2
+25,03/09/25,Galletas para perro,100,100,15,Entretenimiento (mascota),Noche,1
+26,04/09/25,Supermercado,200,250,30,Alimentos,Tarde,2
+27,05/09/25,Salida restaurante,430,500,110,Entretenimiento,Noche,3
+28,06/09/25,Clase de padel,200,250,90,Ejercicio Deporte,Mañana,2
+29,07/09/25,Gasolina,400,400,15,Transporte,Mañana,1
+30,08/09/25,Cine,190,250,140,Entretenimiento,Noche,2
+31,09/09/25,Pedido Amazon,280,350,10,Entretenimiento,Noche,1
+32,10/09/25,Chocolates,150,200,10,Alimentos,Tarde,1
+33,11/09/25,Proteina,500,600,10,Alimentos Salud,Mañana,1
+34,12/09/25,Ropa playera,400,500,30,Entretenimiento,Tarde,1
+35,12/09/25,Salida con amigas,400,450,120,Entretenimiento,Noche,3
+36,13/09/25,Galletas para perro,560,670,8,Entretenimiento (mascota),Mañana,3
+37,14/09/25,Ropa jeans,421,514,17,Entretenimiento,Mañana,2
+38,15/09/25,Salida restaurante,528,645,53,Entretenimiento,Tarde,1
+39,16/09/25,Salida restaurante,231,340,27,Entretenimiento,Tarde,1
+40,17/09/25,Cine,484,568,51,Entretenimiento,Tarde,1
+41,18/09/25,Ropa jeans,658,817,11,Entretenimiento,Mañana,1
+42,19/09/25,Ropa playera,438,457,86,Entretenimiento,Mañana,3
+43,20/09/25,Clase de padel,405,592,29,Ejercicio Deporte,Noche,3
+44,21/09/25,Spotify,387,496,6,Entretenimiento,Mañana,3
+45,22/09/25,Cena con amigas,218,312,60,Entretenimiento,Noche,1
+46,23/09/25,Medicina farmacia,53,244,86,Salud,Mañana,3
+47,24/09/25,Cena con amigas,632,634,78,Entretenimiento,Tarde,1
+48,25/09/25,Cine,491,676,55,Entretenimiento,Noche,2
+49,26/09/25,Spotify,625,702,34,Entretenimiento,Mañana,1
+50,27/09/25,Salida con amigas,449,616,36,Entretenimiento,Tarde,1
+51,28/09/25,Medicina farmacia,476,637,15,Salud,Tarde,2
+52,29/09/25,Proteina,566,712,84,Alimentos Salud,Noche,2
+53,30/09/25,Pedido Amazon,765,888,74,Entretenimiento,Tarde,1
+54,01/10/25,Cena con amigas,113,255,6,Entretenimiento,Tarde,1
+55,02/10/25,Pedido Amazon,73,231,17,Entretenimiento,Noche,2
+56,03/10/25,Uber eats,690,868,36,Alimentos,Tarde,1
+57,04/10/25,Transporte Uber,402,442,56,Transporte,Mañana,1
+58,05/10/25,Medicina,93,179,39,Salud,Tarde,1
+59,06/10/25,Cine,76,94,74,Entretenimiento,Mañana,1
+60,07/10/25,Clase de padel,315,470,54,Ejercicio Deporte,Noche,2
+61,08/10/25,Transporte Uber,769,864,38,Transporte,Tarde,3
+62,09/10/25,Ropa playera,404,539,35,Entretenimiento,Noche,3
+63,10/10/25,Supermercado,383,399,64,Alimentos,Noche,2
+64,11/10/25,Suscripción Amazon,254,410,59,Entretenimiento,Tarde,3
+65,12/10/25,Spotify,521,600,70,Entretenimiento,Tarde,2
+66,13/10/25,Ropa blusa,327,523,56,Entretenimiento,Tarde,3
+67,14/10/25,Galletas para perro,396,557,20,Entretenimiento (mascota),Noche,3
+68,15/10/25,Gasolina,358,479,60,Transporte,Noche,3
+69,16/10/25,Spotify,596,660,83,Entretenimiento,Noche,3
+70,17/10/25,Pedido Amazon,739,762,35,Entretenimiento,Mañana,1
+71,18/10/25,Spotify,594,744,76,Entretenimiento,Tarde,1
+72,19/10/25,Transporte Uber,160,179,42,Transporte,Mañana,3
+73,20/10/25,Salida restaurante,111,258,11,Entretenimiento,Noche,2
+74,21/10/25,Clase de padel,738,903,33,Ejercicio Deporte,Tarde,2
+75,22/10/25,Cena con amigas,612,632,84,Entretenimiento,Noche,3
+76,23/10/25,Ropa playera,548,564,35,Entretenimiento,Tarde,2
+77,24/10/25,Ropa jeans,376,447,46,Entretenimiento,Tarde,3
+78,25/10/25,Salida con amigas,389,518,29,Entretenimiento,Mañana,1
+79,26/10/25,Uber eats,496,515,73,Alimentos,Tarde,1
+80,27/10/25,Ropa jeans,590,636,68,Entretenimiento,Tarde,3
+81,28/10/25,Suscripción Amazon,625,627,9,Entretenimiento,Noche,2
+82,29/10/25,Salida con amigas,328,395,48,Entretenimiento,Noche,3
+83,30/10/25,Ropa playera,460,657,34,Entretenimiento,Noche,2
+84,31/10/25,Café con amiga,421,546,27,Entretenimiento,Noche,2
+85,01/11/25,Salida restaurante,676,786,42,Entretenimiento,Tarde,2
+86,02/11/25,Gasolina,320,394,49,Transporte,Noche,1
+87,03/11/25,Supermercado,581,761,25,Alimentos,Noche,3
+88,04/11/25,Proteina,337,440,57,Alimentos Salud,Mañana,1
+89,05/11/25,Medicina farmacia,420,483,18,Salud,Mañana,2
+90,06/11/25,Salida restaurante,782,822,85,Entretenimiento,Noche,2
+91,07/11/25,Cena con amigas,63,263,29,Entretenimiento,Tarde,1
+92,08/11/25,Spotify,403,457,21,Entretenimiento,Tarde,2
+93,09/11/25,Transporte Uber,195,265,29,Transporte,Noche,2
+94,10/11/25,Salida restaurante,124,309,28,Entretenimiento,Mañana,3
+95,11/11/25,Cine,319,348,5,Entretenimiento,Tarde,1
+96,12/11/25,Ropa playera,504,702,56,Entretenimiento,Mañana,3
+97,13/11/25,Supermercado,707,904,61,Alimentos,Noche,2
+98,14/11/25,Chocolates,763,824,44,Alimentos,Mañana,1
+99,15/11/25,Medicina farmacia,480,672,88,Salud,Noche,1
+100,16/11/25,Salida con amigas,753,859,33,Entretenimiento,Tarde,3
+101,17/11/25,Proteina,138,169,60,Alimentos Salud,Tarde,2
+102,18/11/25,Medicina vitaminas,326,379,82,Alimentos Salud,Tarde,3
+103,19/11/25,Medicina,498,543,88,Salud,Noche,1
+104,20/11/25,Salida con amigas,587,746,57,Entretenimiento,Tarde,2
+105,21/11/25,Galletas para perro,247,300,34,Entretenimiento (mascota),Noche,3
+106,22/11/25,Uber eats,211,379,18,Alimentos,Mañana,1
+107,23/11/25,Chocolates,373,435,81,Alimentos,Tarde,2
+108,24/11/25,Spotify,109,122,6,Entretenimiento,Tarde,3
+109,25/11/25,Pedido Amazon,551,611,19,Entretenimiento,Mañana,3
+110,26/11/25,Proteina,457,608,79,Alimentos Salud,Tarde,2
+111,27/11/25,Café con amiga,307,446,43,Entretenimiento,Mañana,3
+112,28/11/25,Transporte Uber,114,235,78,Transporte,Tarde,2
+113,29/11/25,Spotify,773,776,74,Entretenimiento,Noche,1
+114,30/11/25,Transporte Uber,274,404,52,Transporte,Mañana,1
+115,01/12/25,Supermercado,53,178,16,Alimentos,Noche,2
+116,02/12/25,Salida restaurante,482,662,43,Entretenimiento,Tarde,3
+117,,,,,,,,
+118,,,,,,,,
+119,,,,,,,,
+120,,,,,,,,
+121,,,,,,,,
+122,,,,,,,,
+123,,,,,,,,
+124,,,,,,,,
+125,,,,,,,,
+126,,,,,,,,
+127,,,,,,,,
+128,,,,,,,,
+129,,,,,,,,
+130,,,,,,,,
+131,,,,,,,,
+132,,,,,,,,
+133,,,,,,,,
+134,,,,,,,,
+135,,,,,,,,
+136,,,,,,,,
+137,,,,,,,,
+138,,,,,,,,
+139,,,,,,,,
+140,,,,,,,,
+141,,,,,,,,
+142,,,,,,,,
+143,,,,,,,,
+144,,,,,,,,
+145,,,,,,,,
+146,,,,,,,,
+147,,,,,,,,
+148,,,,,,,,
+149,,,,,,,,
+150,,,,,,,,
+151,,,,,,,,
+152,,,,,,,,
+153,,,,,,,,
+154,,,,,,,,
+155,,,,,,,,
+156,,,,,,,,
+157,,,,,,,,
+158,,,,,,,,
+159,,,,,,,,
+160,,,,,,,,
+161,,,,,,,,
+162,,,,,,,,
+163,,,,,,,,
+164,,,,,,,,
+165,,,,,,,,
+166,,,,,,,,
+167,,,,,,,,
+168,,,,,,,,
+169,,,,,,,,
+170,,,,,,,,
+171,,,,,,,,
+172,,,,,,,,
+173,,,,,,,,
+174,,,,,,,,
+175,,,,,,,,
+176,,,,,,,,
+177,,,,,,,,
+178,,,,,,,,
+179,,,,,,,,
+180,,,,,,,,
+181,,,,,,,,
+182,,,,,,,,
+183,,,,,,,,
+184,,,,,,,,
+185,,,,,,,,
+186,,,,,,,,
+187,,,,,,,,
+188,,,,,,,,
+189,,,,,,,,
+190,,,,,,,,
+191,,,,,,,,
+192,,,,,,,,
+193,,,,,,,,
+194,,,,,,,,
+195,,,,,,,,
+196,,,,,,,,
+197,,,,,,,,
+198,,,,,,,,
+199,,,,,,,,
+200,,,,,,,,
+201,,,,,,,,
+202,,,,,,,,
+203,,,,,,,,
+204,,,,,,,,
+205,,,,,,,,
+206,,,,,,,,
+207,,,,,,,,
+208,,,,,,,,
+209,,,,,,,,
+210,,,,,,,,
+211,,,,,,,,
+212,,,,,,,,
+213,,,,,,,,
+214,,,,,,,,
+215,,,,,,,,
+216,,,,,,,,
+217,,,,,,,,
+218,,,,,,,,
+219,,,,,,,,
+220,,,,,,,,
+221,,,,,,,,
+222,,,,,,,,
+223,,,,,,,,
+224,,,,,,,,
+225,,,,,,,,
+226,,,,,,,,
+227,,,,,,,,
+228,,,,,,,,
+229,,,,,,,,
+230,,,,,,,,
+231,,,,,,,,
+232,,,,,,,,
+233,,,,,,,,
+234,,,,,,,,
+235,,,,,,,,
+236,,,,,,,,
+237,,,,,,,,
+238,,,,,,,,
+239,,,,,,,,
+240,,,,,,,,
+241,,,,,,,,
+242,,,,,,,,
+243,,,,,,,,
+244,,,,,,,,
+245,,,,,,,,
+246,,,,,,,,
+247,,,,,,,,
+248,,,,,,,,
+249,,,,,,,,
+250,,,,,,,,
+251,,,,,,,,
+252,,,,,,,,
+253,,,,,,,,
+254,,,,,,,,
+255,,,,,,,,
+256,,,,,,,,
+257,,,,,,,,
+258,,,,,,,,
+259,,,,,,,,
+260,,,,,,,,
+261,,,,,,,,
+262,,,,,,,,
+263,,,,,,,,
+264,,,,,,,,
+265,,,,,,,,
+266,,,,,,,,
+267,,,,,,,,
+268,,,,,,,,
+269,,,,,,,,
+270,,,,,,,,
+271,,,,,,,,
+272,,,,,,,,
+273,,,,,,,,
+274,,,,,,,,
+275,,,,,,,,
+276,,,,,,,,
+277,,,,,,,,
+278,,,,,,,,
+279,,,,,,,,
+280,,,,,,,,
+281,,,,,,,,
+282,,,,,,,,
+283,,,,,,,,
+284,,,,,,,,
+285,,,,,,,,
+286,,,,,,,,
+287,,,,,,,,
+288,,,,,,,,
+289,,,,,,,,
+290,,,,,,,,
+291,,,,,,,,
+292,,,,,,,,
+293,,,,,,,,
+294,,,,,,,,
+295,,,,,,,,
+296,,,,,,,,
+297,,,,,,,,
+298,,,,,,,,
+299,,,,,,,,
+300,,,,,,,,
+301,2025-08-15,Galletas para perro,559.64,670.02,8,Entretenimiento (mascota),Mañana,3
+302,2025-08-16,Ropa jeans,421.2,513.58,16.5,Entretenimiento,Mañana,2
+303,2025-08-17,Salida restaurante,528.16,645.09,53.2,Entretenimiento,Tarde,1
+304,2025-08-18,Salida restaurante,231.33,339.53,26.8,Entretenimiento,Tarde,1
+305,2025-08-19,Cine,484.05,568.49,51.4,Entretenimiento,Tarde,1
+306,2025-08-20,Ropa jeans,657.51,816.82,10.9,Entretenimiento,Mañana,1
+307,2025-08-21,Ropa playera,437.85,456.53,86.2,Entretenimiento,Mañana,3
+308,2025-08-22,Clase de padel,404.7,592.03,28.7,Ejercicio Deporte,Noche,3
+309,2025-08-23,Spotify,386.65,496.01,6.3,Entretenimiento,,3
+310,2025-08-24,Cena con amigas,217.5,312.04,59.8,Entretenimiento,Noche,1
+311,2025-08-25,Medicina farmacia,53.4,243.5,86.3,Salud,Mañana,3
+312,2025-08-26,Cena con amigas,632.46,633.94,78.1,Entretenimiento,Tarde,1
+313,2025-08-27,Cine,490.88,675.95,54.9,Entretenimiento,Noche,2
+314,2025-08-28,Spotify,624.74,701.82,34.3,Entretenimiento,,1
+315,2025-08-29,Salida con amigas,448.91,616.14,36.4,Entretenimiento,,1
+316,2025-08-30,Medicina farmacia,475.52,637.24,15,Salud,Tarde,2
+317,2025-08-31,Proteina,566.07,712.27,83.8,Alimentos Salud,Noche,2
+318,2025-09-01,Pedido Amazon,764.54,888.39,73.6,Entretenimiento,Tarde,1
+319,2025-09-02,Cena con amigas,113.16,254.52,5.6,Entretenimiento,,1
+320,2025-09-03,Pedido Amazon,73.08,231.4,17,Entretenimiento,Noche,2
+321,2025-09-04,Uber eats,690.04,868.23,36.2,Alimentos,Tarde,1
+322,2025-09-05,Transporte Uber,402.04,441.65,55.5,Transporte,Mañana,1
+323,2025-09-06,Medicina,93.37,179.44,39,Salud,Tarde,1
+324,2025-09-07,Cine,76.22,94.3,74.1,Entretenimiento,,1
+325,2025-09-08,Clase de padel,315.41,470.48,53.7,Ejercicio Deporte,Noche,2
+326,2025-09-09,Transporte Uber,768.98,864.22,37.8,Transporte,Tarde,3
+327,2025-09-10,Ropa playera,403.93,539.37,34.7,Entretenimiento,Noche,3
+328,2025-09-11,Supermercado,382.79,398.99,63.8,Alimentos,Noche,2
+329,2025-09-12,Suscripción Amazon,254.4,409.95,59.4,Entretenimiento,Tarde,3
+330,2025-09-13,Spotify,520.5,600.46,69.7,Entretenimiento,Tarde,2
+331,2025-09-14,Ropa blusa,326.85,522.67,56,Entretenimiento,Tarde,3
+332,2025-09-15,Galletas para perro,396.05,557.43,20.2,Entretenimiento (mascota),Noche,3
+333,2025-09-16,Gasolina,357.53,478.58,60.2,Transporte,Noche,3
+334,2025-09-17,Spotify,595.56,660.05,83.4,Entretenimiento,Noche,3
+335,2025-09-18,Pedido Amazon,739.27,761.64,34.5,Entretenimiento,,1
+336,2025-09-19,Spotify,593.56,743.62,75.5,Entretenimiento,,1
+337,2025-09-20,Transporte Uber,160.03,178.85,41.9,Transporte,,3
+338,2025-09-21,Salida restaurante,110.65,258.05,11.3,Entretenimiento,Noche,2
+339,2025-09-22,Clase de padel,738.47,903.05,33.3,Ejercicio Deporte,Tarde,2
+340,2025-09-23,Cena con amigas,612.18,632.28,84.3,Entretenimiento,Noche,3
+341,2025-09-24,Ropa playera,548.15,564.31,34.9,Entretenimiento,,2
+342,2025-09-25,Ropa jeans,376.33,447.42,45.6,Entretenimiento,,3
+343,2025-09-26,Salida con amigas,388.74,518.31,28.5,Entretenimiento,Mañana,1
+344,2025-09-27,Uber eats,496.4,515.15,72.7,Alimentos,Tarde,1
+345,2025-09-28,Ropa jeans,590.3,635.7,68.4,Entretenimiento,Tarde,3
+346,2025-09-29,Suscripción Amazon,625.19,627.38,9.1,Entretenimiento,Noche,2
+347,2025-09-30,Salida con amigas,328.41,395.26,48.3,Entretenimiento,Noche,3
+348,2025-10-01,Ropa playera,460.18,656.53,33.7,Entretenimiento,Noche,2
+349,2025-10-02,Café con amiga,421.03,545.55,26.9,Entretenimiento,,2
+350,2025-10-03,Salida restaurante,676.4,785.76,41.8,Entretenimiento,Tarde,2
+351,2025-10-04,Gasolina,319.99,394.12,49,Transporte,,1
+352,2025-10-05,Supermercado,581.42,761.21,25,Alimentos,Noche,3
+353,2025-10-06,Proteina,336.86,440.29,57.1,Alimentos Salud,Mañana,1
+354,2025-10-07,Medicina farmacia,420.25,482.8,18.1,Salud,Mañana,2
+355,2025-10-08,Salida restaurante,782.24,822.22,84.9,Entretenimiento,Noche,2
+356,2025-10-09,Cena con amigas,63.47,262.75,28.8,Entretenimiento,Tarde,1
+357,2025-10-10,Spotify,402.65,456.56,20.6,Entretenimiento,,2
+358,2025-10-11,Transporte Uber,195.38,264.88,28.8,Transporte,Noche,2
+359,2025-10-12,Salida restaurante,123.57,309.48,28.4,Entretenimiento,Mañana,3
+360,2025-10-13,Cine,318.54,348,5.2,Entretenimiento,,1
+361,2025-10-14,Ropa playera,503.87,702.17,56.2,Entretenimiento,,3
+362,2025-10-15,Supermercado,707.19,903.87,60.9,Alimentos,Noche,2
+363,2025-10-16,Chocolates,762.86,824.32,44.2,Alimentos,Mañana,1
+364,2025-10-17,Medicina farmacia,480.17,672.42,87.7,Salud,Noche,1
+365,2025-10-18,Salida con amigas,753.31,858.73,32.5,Entretenimiento,Tarde,3
+366,2025-10-19,Proteina,137.64,169.08,60,Alimentos Salud,Tarde,2
+367,2025-10-20,Medicina vitaminas,325.84,378.52,82,Alimentos Salud,Tarde,3
+368,2025-10-21,Medicina,498.1,542.79,88.4,Salud,Noche,1
+369,2025-10-22,Salida con amigas,587.05,746.22,57.2,Entretenimiento,Tarde,2
+370,2025-10-23,Galletas para perro,246.82,300.46,34.1,Entretenimiento (mascota),Noche,3
+371,2025-10-24,Uber eats,210.88,378.8,17.6,Alimentos,,1
+372,2025-10-25,Chocolates,372.99,434.67,81.1,Alimentos,Tarde,2
+373,2025-10-26,Spotify,109.12,122.04,6.2,Entretenimiento,Tarde,3
+374,2025-10-27,Pedido Amazon,551.14,610.83,18.9,Entretenimiento,Mañana,3
+375,2025-10-28,Proteina,457.25,608.47,78.8,Alimentos Salud,Tarde,2
+376,2025-10-29,Café con amiga,307.48,446.44,43,Entretenimiento,Mañana,3
+377,2025-10-30,Transporte Uber,113.6,234.73,78,Transporte,,2
+378,2025-10-31,Spotify,773.29,775.64,74.3,Entretenimiento,Noche,1
+379,2025-11-01,Transporte Uber,274.29,404.17,52.2,Transporte,Mañana,1
+380,2025-11-02,Supermercado,53.24,178.49,15.5,Alimentos,,2
+381,2025-11-03,Salida restaurante,482.33,662.01,43.4,Entretenimiento,Tarde,3
+382,2025-11-04,Galletas para perro,381.1,539.88,55.9,Entretenimiento (mascota),Mañana,3
+383,2025-11-05,Transporte Uber,267.3,401.26,12.7,Transporte,Tarde,1
+384,2025-11-06,Café con amiga,58.22,244.46,22.1,Entretenimiento,,2
+385,2025-11-07,Medicina vitaminas,759.94,946.59,63,Alimentos Salud,Mañana,2
+386,2025-11-08,Café con amiga,246.98,283.96,30.7,Entretenimiento,,3
+387,2025-11-09,Pedido Amazon,641.08,815.28,31.4,Entretenimiento,Noche,2
+388,2025-11-10,Salida restaurante,714.05,804.54,28,Entretenimiento,,2
+389,2025-11-11,Medicina,754.97,771.1,24.6,Salud,Noche,3
+390,2025-11-12,Medicina vitaminas,259.27,273.43,16.3,Alimentos Salud,,2
+391,2025-11-13,Galletas para perro,94.65,223.14,37.1,Entretenimiento (mascota),Mañana,2
+392,2025-11-14,Medicina,69.17,99.26,63.6,Salud,Tarde,2
+393,2025-11-15,Cine,566.26,603.27,52,Entretenimiento,Mañana,1
+394,2025-11-16,Ropa blusa,596.6,614.97,31.8,Entretenimiento,Tarde,3
+395,2025-11-17,Cena con amigas,463.74,492.78,58.1,Entretenimiento,Noche,1
+396,2025-11-18,Chocolates,373.58,538.17,65,Alimentos,Tarde,3
+397,2025-11-19,Café con amiga,342.73,448.37,71,Entretenimiento,Tarde,2
+398,2025-11-20,Uber eats,533.38,611.18,9.1,Alimentos,Noche,1
+399,2025-11-21,Salida con amigas,707.82,858.97,44.2,Entretenimiento,Mañana,2
+400,2025-11-22,Spotify,642.7,759.09,43.7,Entretenimiento,Mañana,2
